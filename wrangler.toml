@@ -1,4 +1,4 @@
-name = "cloudflaresub"
+name = "cloudflaresub03-28"
 main = "src/worker.js"
 compatibility_date = "2026-03-06"
 workers_dev = true
